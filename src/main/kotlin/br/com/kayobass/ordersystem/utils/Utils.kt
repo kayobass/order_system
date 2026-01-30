@@ -18,4 +18,9 @@ object Utils {
         usedIds.add(id)
         return id
     }
+
+    fun showBar() {
+        val bar = "-".repeat(40)
+        println(bar)
+    }
 }

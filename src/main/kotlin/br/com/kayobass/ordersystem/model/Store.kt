@@ -6,8 +6,12 @@ class Store {
     var products = mutableListOf<Product>()
 
     fun addProduct(name: String, description: String, price: Double, showLog: Boolean = true) {
-        Product(name, price, description, Utils.generateUniqueId()).also { products.add(it) }
-        if (showLog) println("Product $name added successfully!")
+        if (products.any { it.name == name && it.description == description }) {
+            println("Product $name already exists!")
+        } else {
+            Product(name, price, description, Utils.generateUniqueId()).also { products.add(it) }
+            if (showLog) println("Product $name added successfully!")
+        }
     }
 
     fun listProducts() {
