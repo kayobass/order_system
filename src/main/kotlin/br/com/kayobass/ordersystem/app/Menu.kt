@@ -198,6 +198,7 @@ class Menu {
                 Agradecemos pela preferência e esperamos vê-lo novamente em breve!
             """.trimIndent()
                 )
+                order.orders.clear()
             } else {
                 order.status = OrderStatus.DENIED
                 println(

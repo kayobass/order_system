@@ -93,8 +93,4 @@ class Order(val store: Store) {
         if (showPrice) println("Total Price: R$${"%.2f".format(total)}")
     }
 
-    private fun editQuantity() {
-
-    }
-
 }
